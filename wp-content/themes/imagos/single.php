@@ -2,6 +2,11 @@
     get_header();
 
     the_post();
+
+    $post_id = $post->ID;
+
+    if( has_post_thumbnail() ):
+                    
 ?>
 <div class="main">
     <section class="module-small">
