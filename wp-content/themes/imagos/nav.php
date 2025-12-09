@@ -7,7 +7,7 @@
             <ul class="nav navbar-nav navbar-right">
               <li><a class="dropdown-toggle" href="<?php echo home_url();?>" data-toggle="dropdown">Home</a>
                 </li>
-                <li><a href="<?php echo get_page_link(get_page_object('PROJECTS')->ID);?>" data-toggle="dropdown">Projects</a> <!--  -->
+                <li><a href="<?php echo get_page_link(get_page_object('PROJECTS')->ID);?>" data-toggle="dropdown">Projects</a>
                 </li>
                 <li><a href="<?php echo get_page_link(get_page_object('CONTACT')->ID);?>" data-toggle="dropdown">Contact</a>
                 </li>

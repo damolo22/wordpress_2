@@ -119,3 +119,15 @@
         register_sidebar( $args );
     }
     add_action('widgets_init', 'register_widgets_zone');
+
+
+    function get_post_categories_boot( $post_id ) {
+
+        $cats = get_the_category( $post_id ); //Devuelve una coleccion de objetos tipo categoria
+
+        foreach( $cat as $cat ){
+            $categories .= '<a href="'.get_category_link($cat->term_id) .'" data-text="' .$cat->name. '" class="">' .$cat->name. '</a>' ;
+        }
+
+        return $categories;
+    }
